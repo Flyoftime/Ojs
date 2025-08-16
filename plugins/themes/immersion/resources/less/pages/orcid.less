@@ -1,0 +1,37 @@
+/**
+ * @file resources/less/pages/orcidProfile.less
+ *
+ * Copyright (c) 2014-2024 Simon Fraser University
+ * Copyright (c) 2003-2024 John Willinsky
+ * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+ *
+ * @brief Stylesheet for ORCID-related templates and icons
+ *
+ * @link templates/pages/orcidAbout.tpl
+ * @link templates/pages/orcidVerify.tpl
+ *
+ */
+
+// Registration page;
+#connect-orcid-button {
+	background-color: transparent;
+	border: 1px solid @primary-color;
+	color: @primary-color;
+	font-family: @font-family-primary;
+	font-size: smaller;
+	padding: .75em 1em;
+	font-weight: 600;
+
+	&:hover {
+		background-color: @primary-color;
+		border: 1px solid @primary-color;
+		color: @secondary-color;
+	}
+}
+
+.orcid_icon {
+	height: 24px;
+	width: 24px;
+	margin-left: 2px;
+	margin-right: 1px;
+}
