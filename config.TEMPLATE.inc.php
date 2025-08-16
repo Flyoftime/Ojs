@@ -138,11 +138,12 @@ sandbox = Off
 
 [database]
 
-driver = mysqli
+driver = postgres9
 host = localhost
-username = ojs
-password = ojs
-name = ojs
+username = ojs2
+password = 123456
+name = ojs2
+
 
 ; Set the non-standard port and/or socket, if used
 ; port = 3306
